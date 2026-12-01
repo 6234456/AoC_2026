@@ -1,0 +1,6 @@
+/.cpcache/
+/.clj-kondo/.cache/
+/.idea/
+/.lsp/.cache/
+/*.iml
+/inputs/*/real.txt
